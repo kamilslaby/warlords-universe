@@ -1,7 +1,7 @@
 import { getCollection } from "astro:content";
 import { titleOf } from "./entry";
 
-export const types = ["races", "factions", "locations", "general", "champions", "bestiary"] as const;
+export const types = ["races", "factions", "locations", "general", "champions", "bestiary", "history"] as const;
 const WIKILINK = /\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]/g;
 const norm = (s: string) => s.trim().toLowerCase();
 const stripCode = (s: string) =>

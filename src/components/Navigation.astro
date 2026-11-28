@@ -4,6 +4,7 @@ const links = [
     { href: "/races/", label: "Races" },
     { href: "/factions/", label: "Factions" },
     { href: "/champions/", label: "Champions" },
+    { href: "/timeline", label: "History" },
     { href: "/bestiary/", label: "Bestiary" },
     { href: "/locations/", label: "Locations" },
     { href: "/tags/", label: "Tags" },
@@ -12,11 +13,11 @@ const links = [
 const path = Astro.url.pathname;
 ---
 
-<div class="px-8 border-b border-stone-200 bg-white">
-    <div class="container mx-auto px-8 max-w-6xl py-1">
+<div class="px-4 border-b border-stone-200 bg-white">
+    <div class="container mx-auto max-w-6xl py-1">
     <nav class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 px-4 py-3 text-sm">
         <a href="/" class="font-semibold">Warlords</a>
-        <a href="/">|</a>
+        <a href="/" class="hidden md:block">|</a>
         {links.map((l) => (
         <a
             href={l.href}
