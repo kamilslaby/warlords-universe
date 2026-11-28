@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/Base.astro'; // match your layout's name/path
+import { getCollection } from 'astro:content';
+import { basename } from 'node:path';
+import Timeline from '../components/Timeline.astro';
+
+const entries = (
+  await getCollection('history', ({ data }) =>
+    data.published && data.timeline && data.t_year !== undefined
+  )
+).sort((a, b) => a.data.t_year! - b.data.t_year! || a.id.localeCompare(b.id));
+
+let currentEra: string | undefined;
+const events = entries.map((e) => {
+  currentEra = e.data.era ?? currentEra;
+  return {
+    title: basename(e.filePath!, '.md'),
+    year: e.data.t_year,
+    era: currentEra,
+    summary: e.data.summary,
+    href: `/history/${e.id}/`,
+  };
+});
+---
+<BaseLayout title="Timeline">
+  <h1 class="text-center text-4xl font-bold py-32">Timeline</h1>
+  <Timeline events={events} />
+</BaseLayout>

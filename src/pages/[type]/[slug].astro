@@ -8,7 +8,7 @@ import { tagUrl } from "../../lib/content";
 
 export async function getStaticPaths() {
   // tutaj dodaje nowa katerogie
-  const types = ["races", "factions", "locations", "general", "champions", "bestiary"] as const;
+  const types = ["races", "factions", "locations", "general", "champions", "bestiary", "history"] as const;
   const paths = [];
   for (const type of types) {
     const entries = await getCollection(type, ({ data }) => data.published);

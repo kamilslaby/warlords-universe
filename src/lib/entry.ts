@@ -36,4 +36,5 @@ export const typeLabels: Record<string, { singular: string; plural: string }> = 
   general: { singular: "General", plural: "General" },
   champions: { singular: "Champion", plural: "Champions" },
   bestiary: { singular: "Bestiary", plural: "Bestiary" },
+  history: { singular: "Event", plural: "History" },
 };

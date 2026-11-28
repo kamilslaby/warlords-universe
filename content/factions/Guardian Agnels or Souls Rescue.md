@@ -18,7 +18,7 @@ It was formed by [[Salvador The Hand Of God]], the former Inquisitor, when his o
 
 He used his combined military training, experience from serving as the great prosecutor with the outlawed power of VU to search for his daughter. 
 
-He never found her, but dedicated his life to support similar situations. Now the Guardian Angles are widely know, but not fully supported by [[Keepers of Hope]]. They are considered something like nessesary lesser evil. And even in some occasions they receive the Chruch blessings for their hunts. 
+He never found her, but dedicated his life to support similar situations. Now the Guardian Angles are widely know, but not fully supported by [[WARLORDS_WORLDBOOK/factions/Keepers of Hope]]. They are considered something like nessesary lesser evil. And even in some occasions they receive the Chruch blessings for their hunts. 
 
 The problem with dying to [[Spirit Walker]] is your soul is being captured and your are enslaved for eternity. 
 

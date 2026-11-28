@@ -12,7 +12,7 @@ aliases:
 # Kingdom of Zeal
 
 subfactions: 
-1. [[Keepers of Hope]]
+1. [[WARLORDS_WORLDBOOK/factions/Keepers of Hope]]
 2. [[Inquisition]]
 3. [[Technocrats]]
 

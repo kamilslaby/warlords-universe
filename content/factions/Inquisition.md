@@ -9,7 +9,7 @@ aliases: []
 ---
 # Inquisition 
 
-It's a special forces and political police of the [[Kingdom of Zeal (General Faction)]]. Their lower tiers track and prosecute the Heretics of those who defy the [[Keepers of Hope]] and faith in Godking
+It's a special forces and political police of the [[Kingdom of Zeal (General Faction)]]. Their lower tiers track and prosecute the Heretics of those who defy the [[WARLORDS_WORLDBOOK/factions/Keepers of Hope]] and faith in Godking
 
 Doctrines:
 - Doctrine of Royal Inquisition

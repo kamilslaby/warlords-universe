@@ -10,7 +10,7 @@ aliases: []
 
 ## Human Zeal 
 
-Based on the belies of [[Keepers of Hope]]
+Based on the belies of [[WARLORDS_WORLDBOOK/factions/Keepers of Hope]]
 
 ## Hive Believers
 
@@ -31,7 +31,7 @@ They belive that VU powers (or magic) is the manifestion of the God.
 
 ## Naturalists
 
-They belvie in pure blood and not modifying the body. Only natural, old way of living. But in the same time. They reject the teaching of the [[Keepers of Hope]]. They often worship local Gods of [[Momei]] or [[Somor]].
+They belvie in pure blood and not modifying the body. Only natural, old way of living. But in the same time. They reject the teaching of the [[WARLORDS_WORLDBOOK/factions/Keepers of Hope]]. They often worship local Gods of [[Momei]] or [[Somor]].
 
 ## Believers of the Old God 
 
