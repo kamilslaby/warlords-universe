@@ -65,7 +65,7 @@ There are many factions and sub factions in the universe. But only some of them 
 Index of /
 1. [[Empire and Republic]]
 2. [[Kingdom of Zeal (General Faction)]]
-3. [[WARLORDS_WORLDBOOK/factions/Keepers of Hope]]
+3. [[Keepers of Hope]]
 4. [[Inquisition]]
 5. [[Confederation (General Faction)]]
 6. [[Order of Bloodmothers]]
