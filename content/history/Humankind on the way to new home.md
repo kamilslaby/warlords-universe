@@ -6,7 +6,7 @@ image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 aliases: []
 timeline: true
-t_year: 1
+t_year: 12
 era: The Great Pilgrimage
 ---
 # On the way to new home

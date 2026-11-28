@@ -1,13 +1,13 @@
 ---
 published: true
-summary: This is summary of the page
+summary: Anomalies of unknown origin are recorded at sites across Earth
 tags: []
 image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 aliases: []
 timeline: true
 t_order: -20
-t_year: -400
+t_year: -423
 era: Old World
 ---
 # First Black Amber 

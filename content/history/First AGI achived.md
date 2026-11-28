@@ -7,7 +7,7 @@ imageAlt: placeholder graphics
 aliases: []
 timeline: true
 t_year: -41
-era: Old World
+era: Gates of Tomorrow
 ---
 # First AGI achived
 

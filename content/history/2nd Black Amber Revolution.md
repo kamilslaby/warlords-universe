@@ -1,14 +1,13 @@
 ---
 published: true
-summary: This is summary of the page
+summary: Amber being source for time and place manipulation
 tags: []
 image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 aliases: []
 timeline: true
-t_year: -10
+t_order: -12
+t_year: -176
 era: Old World
 ---
-# TITLE
-
 

@@ -47,7 +47,7 @@ The world is populated by many different species with different forms and levels
 
 Index of /
 - [[Humankind]]
-- [[Primers]]
+- [[WARLORDS_WORLDBOOK/races/Primers]]
 - [[Clusters]] 
 - [[Somor]] 
 - [[Akicavs (Race)]]
@@ -186,7 +186,7 @@ Those that have harnessed the power of VU. Are not afraid of the night.
 
 ## Common Language 
 
-The common language is a version of [[Primers]] language (that comes from the mix of Chinese, Polish and English) mixed with [[Somor]] 
+The common language is a version of [[WARLORDS_WORLDBOOK/races/Primers]] language (that comes from the mix of Chinese, Polish and English) mixed with [[Somor]] 
 
 Depending on the region some specific local accents and terminology may apply.  
 
