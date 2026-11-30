@@ -8,8 +8,6 @@ aliases: []
 ---
 # Fog
 
-(not cannon, subject to change)
-
 In the full moon during thre night of the spirit moon, it turns deep green.
 At the time the fog that normally covers the continent is getting amped by the VU. 
 during the night the deadly fog is hovering over the ground.

@@ -10,43 +10,44 @@ t_year:
 era:
 ---
 
+# System Organization
 
-Organizacja:
-1. Classes - 
-2. Ascendencies - specialized subclasses that are locking out. 
-3. Build - limited skill bar with abilities. 
-4. Atributes  - 
-5. Masteries -? 
-6. Proficiencies - nabywalne skille za powatrzalną czynność
-7. Reputations - points for certain factions to have their skills or questes or items. 
-8. Virtues - Pernament boosts that are reward for completing diffucult content
+1. **Classes:** Core character archetypes.
+2. **Ascendancies:** Specialized subclasses that potentially lock players out of other specialization paths.
+3. **Builds:** A limited skill bar with selected abilities (perhaps 8 to 12 skills per bar).
+4. **Attributes:** Core character statistics.
+5. **Masteries:** To be defined.
+6. **Proficiencies:** Skills acquired and improved through repeated activities.
+7. **Reputations:** Points earned with specific factions that unlock access to unique skills, quests, or items.
+8. **Virtues:** Permanent bonuses awarded for completing challenging content.
 
+# Classes
 
-# Classes 
+• We start without a class and can later acquire our primary class.
 
-- We start as no-class. Then we can learn our main class. 
-- later on we can get second class. First class have primary attribute, that is unique. We can't have primary aribute from second class. 
-- Then there is ascendency (specialization?) for core class. We can push further (but we are lcoking outselfs from it?)
+• Later on, we can acquire a secondary class. The primary class has a unique primary attribute. We cannot access the primary attribute of our secondary class.
 
-Ideas for classes:
-1. Spectre (hacker?) 
-2. Adept 
-	1. Monk
-3. Hunter
-4. Class about spears
-5. Soul Ranger? 
-6. Palladin
-7. Paragon
+• We can further develop our primary class through an Ascendancy (specialization). Choosing an Ascendancy could potentially lock us out of other specialization paths.
+
+## Class Ideas
+
+1. Spectre (hacker class)
+2. Adept
+   3. Monk
+4. Hunter
+5. Spear focused class
+6. Soul Ranger (base class for Guardian Angels or Soul Rescuers?)
+7. Paladin / Paragon
 8. Dervish
-9. Engineer
+9. Engineer (Working with turrets and bots?)
 
-# Skills 
+# Proficiencies
 
-There are also skills, like in Tibia or RuneScape. 
-- Vu senses
+The more you perform an activity, the more proficient you become at it.
 
-There are also mastery classes for extra things. Like professions. Like fishing. Blacksmithing. 
-
+1. Playing musical instruments
+2. Fishing
+3. Blacksmithing
 
 
 
