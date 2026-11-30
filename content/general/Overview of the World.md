@@ -27,18 +27,6 @@ Hope you will life to hear another bell.
 
 History is divided into three major periods, with pivotal events marking the transitions. The Extinction Event have reset the perception of time. Now it is being measured in "before extinction" and "after extinction", BE and AE respectfully
 
-**The Before (800 BE to 0 BE)**  
-This era covers the history of Terra-1 (Earth) up to the Extinction Event that have reset time Many records from this period have been lost.
-
-**The Extinction Event (0 AE)**  
-The Extinction Event ended the Before and marked the beginning of a new calendar.
-
-**The Great Pilgrimage (0 AE to 1200 AE)**  
-Humanity journeys to Prime 1 in search of a new home.
-
-**New Dawn (1200 AE onward)**  
-Humanity reaches Prime 1 and faces the hardships of settling on an unfamiliar world.
-
 [Explore the Timeline](/timeline)
   
 ## Races
@@ -46,16 +34,16 @@ Humanity reaches Prime 1 and faces the hardships of settling on an unfamiliar wo
 The world is populated by many different species with different forms and levels of intelligence. It’s hard to decisively state what else is being hidden in the shadows outside of known universe. But here are those recognized on the broader scale that have been able to create and establish societies and do have intelligence. 
 
 Index of /
-- [[Humankind]]
-- [[WARLORDS_WORLDBOOK/races/Primers]]
-- [[Clusters]] 
-- [[Somor]] 
-- [[Akicavs (Race)]]
-- [[Momei (Race)]]
-- [[Jaders (race)]] 
-- [[Relics]]
-- [[Djins]]
-- [[Ancients]]
+1. [[Humankind]]
+2. [[WARLORDS_WORLDBOOK/races/Primers]]
+3. [[Clusters]] 
+4. [[Somor]] 
+5. [[Akicavs (Race)]]
+6. [[Momei (Race)]]
+7. [[Jaders (race)]] 
+8. [[Relics]]
+9. [[Djins]]
+10. [[Ancients]]
 
 
 ## Factions
