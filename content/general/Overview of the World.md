@@ -40,7 +40,7 @@ Index of /
 4. [[Somor]] 
 5. [[Akicavs (Race)]]
 6. [[Momei (Race)]]
-7. [[Jaders (race)]] 
+7. [[Jaders (Race)]] 
 8. [[Relics]]
 9. [[Djins]]
 10. [[Ancients]]

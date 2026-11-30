@@ -10,10 +10,12 @@ aliases: []
 
 > "You can't kill what never lied"
 
-Semi-AGI robots with shared conciseness called clusters (2nd generation of AGI). They serve humans. Sometimes they run semi independent outposts. 
+Semi-AGI robots with shared conciseness inside fusion core made of enchanted black amber. Many bots are connected to the same core, hence the name cluster. 
 
-They do not run their independent faction. They are dependent on
+They are 2nd generation of AGI. They serve whoever is the holder (admin) of the core. 
 
-They are mainly being build by [[Technocrats]], but some efforts to create the same level technology is being done by [[Harvesters]] from [[Confederation (General Faction)|Confederation]] - but those are more "human"
+Sometimes they run semi independent outposts of the prepared set of instructions. 
 
-The name Clusters are taken from the fact that they counsiness is being powered by the field created by black amber fusion core that is doing computation and creating field where they can operate. This is build in safety switch. That is being required by law by [[Kingdom of Zeal (General Faction)|Kingdom]]. But there are no such regurations in [[Confederation (General Faction)|Confederation]]. This might lead to some issues in the future.
+They are mainly being build by [[Technocrats]], but some efforts to create the same level technology is being done by [[Harvesters]] from [[Confederation (General Faction)|Confederation]] - but those are more "human" by using parts of the human bodies for it. 
+
+The core is doing computation and creating field where they can operate. This is also build in safety switch. That is being required by law by [[Kingdom of Zeal (General Faction)|Kingdom]]. But there are no such regurations in [[Confederation (General Faction)|Confederation]]. This might lead to some issues in the future.

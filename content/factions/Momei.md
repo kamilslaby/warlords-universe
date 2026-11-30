@@ -8,18 +8,20 @@ aliases: []
 ---
 # Momei
 
-(Both a race and a faction)
+It is both a faction and a race. They do not unite with other species or factions.
 
-(Momei comes from words = **Mo**stly + **Me**mories + i dla zmiękczenia słowa) 
+(The etymology of the word "Momei" comes from **Mo**stly + **Me**mories + "i", which softens the pronunciation to better reflect their fungal appearance, resembling mold.)
 
-Grzyby. W roslinach przechowują wspomnienia. Hoduja się w grzybach. 
+They are a race of fungal people. They store memories and consciousness in the form of seeds or plants that can later be harvested and passed on to another member of their society. Although they share some similarities with a hive mind, they remain independent individuals without a shared consciousness.
 
-Doctrines
+## Doctrines
+
 1. Harmony of Mind - 
 2. Harmony of Life - 
 3. Harmony of Soul - 
-4. Thorns
-5. Fungus
+4. Thorns??
+5. Fungus??
+6. Mold???
 
 
  Buildings 

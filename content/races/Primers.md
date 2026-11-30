@@ -8,7 +8,11 @@ aliases: []
 ---
 # Primers
 
-First people, hatched from colony eggs. Similar to humans, but smaller, fater and their skin is more grey and white. They are less intelligent then humans but have higher survival on the planet. 
+First people on [[Prime-1]]. 
+
+They have been genetically modified for better adoption to gyjnew wors. The first batch has been hatched in lab pods. 
+
+They are similar to humans, but smaller, fater and their skin is more grey and white. They are less intelligent then humans but have higher survival on the planet. 
 
 Due to mutations from exposure to amber they sense vibrations better. 
 

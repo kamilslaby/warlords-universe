@@ -10,7 +10,7 @@ aliases:
 ---
 # Hive of Jaders
 
-Both race and a faction of Jaders. 
+It is both a faction and a race. They do not unite with other species or factions.
 
 Live Underground, they look like kreto jaszczurki. 
 
