@@ -10,7 +10,7 @@ tags:
 image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 ---
-Subfaction of [[Confederation (General Faction)|Confederation]]
+(Subfaction of [[Confederation (General Faction)|Confederation]])
 # Basilisk Group
 
 This faction embodies the typical power fantasy of special forces operators.

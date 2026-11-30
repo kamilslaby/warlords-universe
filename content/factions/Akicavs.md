@@ -10,15 +10,14 @@ aliases:
 ---
 # Akicavs 
 
-It's both faction and race. 
+(Etymology of the name: Aki-cavs = last part from "skorupiAKI" + the first part of "CAVes" + "s" as a plural form. )
 
-The crab beings.
+It is both a faction and a race. They do not unite with other species or factions.
 
-(etymologia: Aki-cavs = Końcówką ze skorupiAKI + poczatek od CAVerns + s jako liczba mnoga)
+Semi intelligent creatures resembling crabs from swamps and beaches. Most of them live in the Black Beaches area. We are not sure how intelligent they are, since they do not use the Common Language.
 
-Semi-intelligent crab like creatues from swamps and beaches. Most of them live in the area of black beaches. We are not sure how inteligent they are, since they do not use the common lang. 
+Depending on where they live, they might differ slightly in appearance:
 
-Also, depending on the place where thye live the might differ a bit in apperance:
-1. caves
-2. ashen
-3. swamps.
+1. Cave variant.
+2. Ashen variant.
+3. Swamp variant.
