@@ -6,7 +6,6 @@ image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 aliases: []
 timeline: true
-t_order: -17
 t_year: -398
 era: Old World
 ---

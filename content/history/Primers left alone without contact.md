@@ -6,8 +6,7 @@ image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 aliases: []
 timeline: true
-t_order: 1
-t_year: -172
+t_year: 1
 era: Gates of Tomorrow
 ---
 
