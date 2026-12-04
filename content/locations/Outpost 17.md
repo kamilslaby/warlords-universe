@@ -8,6 +8,6 @@ aliases: []
 ---
 # Outpost 17
 
-Controlled mostly by [[Harvesters]]
+Controlled mostly by [[Shellers or Harvesters]]
 
 Many questionable body modifications are taking place here. 

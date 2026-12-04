@@ -18,11 +18,33 @@ It has 3 moons
 3. Untitled 
 
 
-Północ zimno, góry i 
-Południe pasmo gorskie, nizej las i pustynia
 
-Prawa strona forest. Ktory oddziela kontynent 
-Lewa strona jeziora
+# Continent 1 - Main
+
+Na północy zaczyna się tundra i xoraz zimniej jest, następnie gejzery, mniejsze pasmo górskie i lodowiec. Który przeistacza się w biegun północny. 
+
+Na środku w miarę umiarkowane tereny. Rzeki jedne płynące z lodowca, drugie z południowych gór. Tutaj łączą się w jeziora. 
+
+Na południe pasmo górskie. W podziemiach żyją jaders. Kopalnie.
+
+Poniżej gór są tropikalne lasy, i [[Akicavs]] tam żyją. Niżej jeszcze plaże i dalej ocean. 
+
+## Continent 2 - Islands 
+
+Na południe archipelag wysp. Tropiki i inny biom. Na prawo święty wulkan. 
+
+## Continent 3 - Ancient
+
+To be decided continent. Here was source of ancient civilization. Later on they colonize the main continent 
+
+## Continent 4 - south pole
+
+Biegun południowy, caly pokryty black beaches. Lawa i kamienie, podziemne systemy jaskin. Ancient culture. 
+
+
+
+
+
 
 ## Nature on Prime-1
 

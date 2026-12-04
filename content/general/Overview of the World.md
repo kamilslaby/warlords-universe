@@ -65,7 +65,7 @@ Index of /
 12. [[Guardian Agnels or Souls Rescue]] 
 13. [[Caravan Guild]]
 14. [[Defenders Of The Nukes]] 
-15. [[Harvesters]] 
+15. [[Shellers or Harvesters]] 
 16. [[Technocrats]]
 17. [[Dervishes]]
 
