@@ -14,10 +14,11 @@ aliases:
 
 It is both a faction and a race. They do not unite with other species or factions.
 
-Semi intelligent creatures resembling crabs from swamps and beaches. Most of them live in the Black Beaches area. We are not sure how intelligent they are, since they do not use the Common Language.
+Semi intelligent creatures resembling crabs from swamps and beaches. Most of them live in the Black Beaches area.
 
-Depending on where they live, they might differ slightly in appearance:
+We are not sure how intelligent they are, since they do not use the Common Language.
 
-1. Cave variant.
-2. Ashen variant.
-3. Swamp variant.
+Depending on where they live, they might differ slightly in appearance
+
+1. Ashen variant - on the south of the main continent. 
+2. Frost Lake variant - in the surrounding of the ice river
