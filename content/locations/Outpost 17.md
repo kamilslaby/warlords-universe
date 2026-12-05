@@ -8,6 +8,8 @@ aliases: []
 ---
 # Outpost 17
 
-Controlled mostly by [[Shellers or Harvesters]]
+Controlled by [[Shellers or Harvesters]]
 
-Many questionable body modifications are taking place here. 
+It's located in the great place on the cross road of two big transport routes.
+
+Many questionable body modifications are taking place here. One of the largest [[Black Markets]] are having place here. 
