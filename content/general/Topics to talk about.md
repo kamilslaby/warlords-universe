@@ -51,3 +51,15 @@ Draft notes of topics I would love to explore in this universe:
 30. No man's land: Wounded soldiers were sometimes left stranded between opposing trenches, unable to receive medical assistance.
 31. Shell shock: Soldiers suffered severe psychological breakdowns, sometimes being accused of cowardice instead of receiving treatment.
 32. Labor camps - meaningless work of prisoners, often without trail (inspired by soviet gulag system)
+33. **Katabasis:** The descent into the underworld, often to retrieve someone, acquire knowledge, or confront death.
+
+MORE CLASSIC MOTIFS
+1. Anabasis: The ascent or return from the underworld, darkness, or exile, often symbolizing rebirth.
+2. Nostos: The journey home after a prolonged absence.
+3. Hubris: Excessive pride or ambition that ultimately leads to one's downfall.
+4. Anagnorisis: A moment of profound recognition or discovery that transforms a character's understanding of reality or themselves.
+5. Peripeteia: A sudden reversal of fortune that dramatically changes a character's fate.
+6. Hamartia: A tragic error in judgment that contributes to the protagonist's downfall.
+7. Psychomachia: The struggle within the human soul, often between personified virtues and vices.
+8. Memento Mori: A reminder of the inevitability of death and the transience of human existence.
+9. Vanitas: The futility of earthly achievements, wealth, beauty, and power in the face of mortality.
