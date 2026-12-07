@@ -13,7 +13,7 @@ aliases: []
 
 Neutral brotherhood of those called to save souls. 
 
-It was formed by [[Salvador The Hand Of God]], the former Inquisitor, when his own daughter [[Laura]] was lost and never made back to home stronghold before the night. When the last bell rang he refused to give up on her and went outside walls to find her. 
+It was formed by [[Salvador The Hand Of God]], the former Inquisitor, when his own daughter [[Lilith, The Slayer of Laura]] was lost and never made back to home stronghold before the night. When the last bell rang he refused to give up on her and went outside walls to find her. 
 
 He used his combined military training, experience from serving as the great prosecutor with the outlawed power of VU to search for his daughter. 
 

@@ -6,6 +6,7 @@ image: ../../src/assets/empty.jpg
 imageAlt: placeholder graphics
 aliases:
   - Lilith
+  - Laura
 ---
 # Laura
 
