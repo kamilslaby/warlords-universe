@@ -11,7 +11,7 @@ era:
 ---
 # Maya, Red Mother of Doom
 
-She was a doctor. After losing her daughter in the accident. She became depressed and substance abuse the [[prism dust]] 
+She was a doctor. After losing her daughter in the accident. She became depressed and substance abuse the [[Prism and Prism Dust]] 
 
 Then she got a demon. Bad Red Djins and went downhill from that moment. 
 

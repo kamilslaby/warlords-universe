@@ -11,7 +11,7 @@ aliases:
 ---
 # Empire and Republic
 
-Empire was a global superpower back on Earth. It rose to it's status thanks to harnessing the power of the [[Black Amber]] that gave them advantage on basically all possible levels.
+Empire was a global superpower back on Earth. It rose to it's status thanks to harnessing the power of the [[WARLORDS_WORLDBOOK/general/Black Amber]] that gave them advantage on basically all possible levels.
 
 Republic was the counter power formed against former senate members of the empire few powerful families and global corporations that were against AI regulations. Those last played the most crucial part in it created sentinel AI that were powered by quantum computer powered by computation speed of black amber. 
 
